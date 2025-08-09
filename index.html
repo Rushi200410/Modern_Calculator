@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Calculator - Java Swing Project</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-content">
+            <h1 class="fade-in">Modern Calculator</h1>
+            <p class="fade-in delay-1">Java Swing | Scientific | Responsive</p>
+            <a href="#about" class="btn fade-in delay-2">Learn More</a>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="about fade-up">
+        <div class="about-text">
+            <h2>About the Project</h2>
+            <p>
+                The <strong>Modern Calculator</strong> is a <strong>Java Swing/AWT</strong> based 
+                scientific calculator application. It supports both <em>keyboard input</em> and 
+                mouse clicks, has <em>dark/light mode</em>, and features robust <em>error handling</em>.
+            </p>
+            <ul>
+                <li>✔ Scientific operations (sqrt, %, 1/x, +/-)</li>
+                <li>✔ Dark/Light mode toggle</li>
+                <li>✔ Keyboard input support</li>
+                <li>✔ Memory functions (MC, MR, MS, M+)</li>
+                <li>✔ Smooth & responsive GUI</li>
+            </ul>
+        </div>
+        <div class="about-image">
+            <img src="calculator.png" alt="Calculator Screenshot">
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features fade-up">
+        <h2>Key Features</h2>
+        <div class="feature-cards">
+            <div class="card hover-rise">
+                <h3>Scientific Functions</h3>
+                <p>Perform advanced calculations with built-in scientific operations.</p>
+            </div>
+            <div class="card hover-rise">
+                <h3>Theme Toggle</h3>
+                <p>Switch between Dark and Light modes for better usability.</p>
+            </div>
+            <div class="card hover-rise">
+                <h3>Keyboard Friendly</h3>
+                <p>Full keyboard support for faster input and calculation.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2025 Modern Calculator | Java Swing Project</p>
+    </footer>
+
+    <script>
+        // Simple fade animation on scroll
+        const faders = document.querySelectorAll('.fade-up, .fade-in');
+        const options = { threshold: 0.2 };
+        const observer = new IntersectionObserver(function(entries, observer) {
+            entries.forEach(entry => {
+                if(entry.isIntersecting){
+                    entry.target.classList.add('visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, options);
+
+        faders.forEach(fader => observer.observe(fader));
+    </script>
+</body>
+</html>
